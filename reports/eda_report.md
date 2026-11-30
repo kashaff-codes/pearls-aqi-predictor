@@ -1,14 +1,14 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-11-29 10:53 UTC from 10,673 hourly
-observations spanning 449.4 days (2025-09-05 to 2026-11-29,
+_Generated 2026-11-30 12:09 UTC from 10,697 hourly
+observations spanning 450.4 days (2025-09-05 to 2026-11-30,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
 
 | Statistic | Value |
 | --- | --- |
-| Mean AQI | 89.7 |
+| Mean AQI | 89.6 |
 | Median AQI | 84.0 |
 | Std. deviation | 21.6 |
 | 95th percentile | 134.0 |
@@ -59,13 +59,13 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 
 | Variable | Correlation with AQI |
 | --- | --- |
-| `pm2_5` | +0.721 |
+| `pm2_5` | +0.720 |
 | `so2` | +0.543 |
-| `pressure` | +0.490 |
+| `pressure` | +0.488 |
 | `co` | +0.467 |
-| `wind_speed` | -0.417 |
+| `wind_speed` | -0.416 |
 | `no2` | +0.391 |
-| `humidity` | -0.366 |
+| `humidity` | -0.364 |
 | `temperature` | -0.288 |
 
 Wind speed is the dominant meteorological control: stagnant air traps

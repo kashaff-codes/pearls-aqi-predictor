@@ -1,0 +1,672 @@
+{
+  "best_model": "ridge",
+  "beats_persistence_baseline": true,
+  "stochastic_guard": null,
+  "requires_tensorflow": false,
+  "improvement_over_baseline_pct": 22.3,
+  "metrics": {
+    "rmse": 15.407020142117808,
+    "mae": 12.466553152463582,
+    "r2": 0.2814904320717351
+  },
+  "metrics_per_horizon": {
+    "24h": {
+      "rmse": 13.018958029597844,
+      "mae": 10.316025264739052,
+      "r2": 0.5015189002398266
+    },
+    "48h": {
+      "rmse": 15.918161086646457,
+      "mae": 13.073945814009189,
+      "r2": 0.24619244750548508
+    },
+    "72h": {
+      "rmse": 17.007283393358737,
+      "mae": 14.009688378642512,
+      "r2": 0.09675994846989344
+    }
+  },
+  "baseline_rmse": 19.829531448330226,
+  "sequence_model": null,
+  "all_results": {
+    "baseline_persistence": {
+      "status": "ok",
+      "train": {
+        "rmse": 19.79981659543985,
+        "mae": 13.992951948094719,
+        "r2": 0.16880228719467058,
+        "per_horizon": {
+          "24h": {
+            "rmse": 16.062181561487172,
+            "mae": 10.981128347001285,
+            "r2": 0.4527841732343374
+          },
+          "48h": {
+            "rmse": 20.257238115731933,
+            "mae": 14.572275466851101,
+            "r2": 0.1297739619853212
+          },
+          "72h": {
+            "rmse": 22.533282917664813,
+            "mae": 16.425452030431774,
+            "r2": -0.07615127363564689
+          }
+        }
+      },
+      "test": {
+        "rmse": 19.829531448330226,
+        "mae": 15.605820105820106,
+        "r2": -0.19371103447358884,
+        "per_horizon": {
+          "24h": {
+            "rmse": 15.936007944474339,
+            "mae": 12.55952380952381,
+            "r2": 0.25311228224305604
+          },
+          "48h": {
+            "rmse": 19.530450380456976,
+            "mae": 16.04563492063492,
+            "r2": -0.13474743729187355
+          },
+          "72h": {
+            "rmse": 23.32886862046917,
+            "mae": 18.21230158730159,
+            "r2": -0.699497948371949
+          }
+        }
+      },
+      "fit_seconds": 0.1
+    },
+    "ridge": {
+      "status": "ok",
+      "train": {
+        "rmse": 14.000075912414582,
+        "mae": 10.264327037890794,
+        "r2": 0.5844218617742373,
+        "per_horizon": {
+          "24h": {
+            "rmse": 11.817613679379393,
+            "mae": 8.400981852324612,
+            "r2": 0.7037835549076105
+          },
+          "48h": {
+            "rmse": 14.652451086396656,
+            "mae": 10.850311239595563,
+            "r2": 0.5447057473929311
+          },
+          "72h": {
+            "rmse": 15.28581240058279,
+            "mae": 11.541688021752147,
+            "r2": 0.5047762830221723
+          }
+        }
+      },
+      "test": {
+        "rmse": 15.407020142117808,
+        "mae": 12.466553152463582,
+        "r2": 0.2814904320717351,
+        "per_horizon": {
+          "24h": {
+            "rmse": 13.018958029597844,
+            "mae": 10.316025264739052,
+            "r2": 0.5015189002398266
+          },
+          "48h": {
+            "rmse": 15.918161086646457,
+            "mae": 13.073945814009189,
+            "r2": 0.24619244750548508
+          },
+          "72h": {
+            "rmse": 17.007283393358737,
+            "mae": 14.009688378642512,
+            "r2": 0.09675994846989344
+          }
+        }
+      },
+      "fit_seconds": 0.1
+    },
+    "random_forest": {
+      "status": "ok",
+      "train": {
+        "rmse": 2.7849602275899477,
+        "mae": 1.6804915114126533,
+        "r2": 0.9835547913890451,
+        "per_horizon": {
+          "24h": {
+            "rmse": 2.5900676835519802,
+            "mae": 1.6175850817970125,
+            "r2": 0.9857710840283402
+          },
+          "48h": {
+            "rmse": 2.7987320649233056,
+            "mae": 1.6898118668221993,
+            "r2": 0.9833890582790565
+          },
+          "72h": {
+            "rmse": 2.9540918454177065,
+            "mae": 1.7340775856187527,
+            "r2": 0.9815042318597385
+          }
+        }
+      },
+      "test": {
+        "rmse": 18.974728471622676,
+        "mae": 15.727936114465072,
+        "r2": -0.08958120143053523,
+        "per_horizon": {
+          "24h": {
+            "rmse": 16.321457155625684,
+            "mae": 13.787341947213347,
+            "r2": 0.2165449195096535
+          },
+          "48h": {
+            "rmse": 19.42418090913024,
+            "mae": 16.00333849255461,
+            "r2": -0.12243221339701349
+          },
+          "72h": {
+            "rmse": 20.890959624724765,
+            "mae": 17.393127903627263,
+            "r2": -0.3628563104042455
+          }
+        }
+      },
+      "fit_seconds": 58.3
+    },
+    "gradient_boosting": {
+      "status": "ok",
+      "train": {
+        "rmse": 6.711269034773144,
+        "mae": 5.072226148820276,
+        "r2": 0.9044990837731189,
+        "per_horizon": {
+          "24h": {
+            "rmse": 6.1104483997773755,
+            "mae": 4.601249134605385,
+            "r2": 0.9208053670475179
+          },
+          "48h": {
+            "rmse": 6.7746812799779335,
+            "mae": 5.1741507429947395,
+            "r2": 0.9026694126603592
+          },
+          "72h": {
+            "rmse": 7.203437379452203,
+            "mae": 5.441278568860703,
+            "r2": 0.89002247161148
+          }
+        }
+      },
+      "test": {
+        "rmse": 16.172340582996995,
+        "mae": 13.356319668752297,
+        "r2": 0.20979056974304464,
+        "per_horizon": {
+          "24h": {
+            "rmse": 13.903387451847111,
+            "mae": 10.936043160181983,
+            "r2": 0.43149080441105137
+          },
+          "48h": {
+            "rmse": 17.33944492177677,
+            "mae": 14.619004426293323,
+            "r2": 0.10557264149185552
+          },
+          "72h": {
+            "rmse": 17.049142704718168,
+            "mae": 14.513911419781586,
+            "r2": 0.09230826332622699
+          }
+        }
+      },
+      "fit_seconds": 190.5
+    },
+    "xgboost": {
+      "status": "ok",
+      "train": {
+        "rmse": 1.5338401625768463,
+        "mae": 1.1337678005536491,
+        "r2": 0.9950114106040018,
+        "per_horizon": {
+          "24h": {
+            "rmse": 1.5746133974017462,
+            "mae": 1.1784756960763771,
+            "r2": 0.9947410689984746
+          },
+          "48h": {
+            "rmse": 1.5008481704874,
+            "mae": 1.100742054013864,
+            "r2": 0.9952231112412142
+          },
+          "72h": {
+            "rmse": 1.5251374858906503,
+            "mae": 1.1220856515707063,
+            "r2": 0.9950700515723164
+          }
+        }
+      },
+      "test": {
+        "rmse": 16.659231448082625,
+        "mae": 13.679551830998173,
+        "r2": 0.16254048498991913,
+        "per_horizon": {
+          "24h": {
+            "rmse": 14.568544972943833,
+            "mae": 11.772089549473353,
+            "r2": 0.37579304910168787
+          },
+          "48h": {
+            "rmse": 18.207759068466732,
+            "mae": 15.208575748261952,
+            "r2": 0.013748470344126962
+          },
+          "72h": {
+            "rmse": 16.994851702746214,
+            "mae": 14.057990195259215,
+            "r2": 0.09807993552394256
+          }
+        }
+      },
+      "fit_seconds": 15.5
+    },
+    "tf_mlp": {
+      "status": "ok",
+      "train": {
+        "rmse": 27.478984246964647,
+        "mae": 19.625143138716016,
+        "r2": -0.6010830967311265,
+        "per_horizon": {
+          "24h": {
+            "rmse": 26.136339814487297,
+            "mae": 18.635517234564794,
+            "r2": -0.4489023751051968
+          },
+          "48h": {
+            "rmse": 28.724777040729727,
+            "mae": 20.405046090626477,
+            "r2": -0.7497860116988893
+          },
+          "72h": {
+            "rmse": 27.514771501809047,
+            "mae": 19.834866090956773,
+            "r2": -0.6045609033892032
+          }
+        }
+      },
+      "test": {
+        "rmse": 30.064455165579535,
+        "mae": 23.62535871778216,
+        "r2": -1.7236074837847337,
+        "per_horizon": {
+          "24h": {
+            "rmse": 28.428259196225817,
+            "mae": 22.001471299973744,
+            "r2": -1.3768226395483665
+          },
+          "48h": {
+            "rmse": 31.850273024408775,
+            "mae": 25.1249613610525,
+            "r2": -2.0178733698300957
+          },
+          "72h": {
+            "rmse": 29.816246922646872,
+            "mae": 23.749643492320228,
+            "r2": -1.7761264419757463
+          }
+        }
+      },
+      "fit_seconds": 7.9
+    },
+    "tf_lstm": {
+      "status": "ok",
+      "train": {
+        "rmse": 20.164494323063614,
+        "mae": 14.115604388573672,
+        "r2": 0.13785821616409885,
+        "per_horizon": {
+          "24h": {
+            "rmse": 18.92053625019432,
+            "mae": 13.148385237026751,
+            "r2": 0.2406946314424976
+          },
+          "48h": {
+            "rmse": 20.379762218120813,
+            "mae": 14.300862101530466,
+            "r2": 0.11921515673800598
+          },
+          "72h": {
+            "rmse": 21.13052516745946,
+            "mae": 14.897565827163803,
+            "r2": 0.05366486031156903
+          }
+        }
+      },
+      "test": {
+        "rmse": 17.250560906688907,
+        "mae": 14.417845261790765,
+        "r2": 0.10201736365145575,
+        "per_horizon": {
+          "24h": {
+            "rmse": 16.520892773502247,
+            "mae": 13.994081270127069,
+            "r2": 0.19728150855776627
+          },
+          "48h": {
+            "rmse": 17.30281175102427,
+            "mae": 14.376655442374092,
+            "r2": 0.10934797549143105
+          },
+          "72h": {
+            "rmse": 17.900233581191294,
+            "mae": 14.882799072871132,
+            "r2": -0.0005773930948300698
+          }
+        }
+      },
+      "fit_seconds": 18.2
+    }
+  },
+  "feature_columns": [
+    "pm2_5",
+    "pm10",
+    "no2",
+    "so2",
+    "o3",
+    "co",
+    "dust",
+    "aerosol_optical_depth",
+    "methane",
+    "temperature",
+    "humidity",
+    "pressure",
+    "wind_speed",
+    "wind_direction",
+    "precipitation",
+    "boundary_layer_height",
+    "aqi",
+    "hour",
+    "day_of_week",
+    "day_of_year",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "month_sin",
+    "month_cos",
+    "aqi_lag_1h",
+    "aqi_lag_2h",
+    "aqi_lag_3h",
+    "aqi_lag_6h",
+    "aqi_lag_12h",
+    "aqi_lag_24h",
+    "aqi_lag_48h",
+    "aqi_lag_72h",
+    "pm2_5_lag_1h",
+    "pm2_5_lag_2h",
+    "pm2_5_lag_3h",
+    "pm2_5_lag_6h",
+    "pm2_5_lag_12h",
+    "pm2_5_lag_24h",
+    "pm2_5_lag_48h",
+    "pm2_5_lag_72h",
+    "pm10_lag_1h",
+    "pm10_lag_2h",
+    "pm10_lag_3h",
+    "pm10_lag_6h",
+    "pm10_lag_12h",
+    "pm10_lag_24h",
+    "pm10_lag_48h",
+    "pm10_lag_72h",
+    "no2_lag_1h",
+    "no2_lag_2h",
+    "no2_lag_3h",
+    "no2_lag_6h",
+    "no2_lag_12h",
+    "no2_lag_24h",
+    "no2_lag_48h",
+    "no2_lag_72h",
+    "o3_lag_1h",
+    "o3_lag_2h",
+    "o3_lag_3h",
+    "o3_lag_6h",
+    "o3_lag_12h",
+    "o3_lag_24h",
+    "o3_lag_48h",
+    "o3_lag_72h",
+    "dust_lag_1h",
+    "dust_lag_2h",
+    "dust_lag_3h",
+    "dust_lag_6h",
+    "dust_lag_12h",
+    "dust_lag_24h",
+    "dust_lag_48h",
+    "dust_lag_72h",
+    "boundary_layer_height_lag_1h",
+    "boundary_layer_height_lag_2h",
+    "boundary_layer_height_lag_3h",
+    "boundary_layer_height_lag_6h",
+    "boundary_layer_height_lag_12h",
+    "boundary_layer_height_lag_24h",
+    "boundary_layer_height_lag_48h",
+    "boundary_layer_height_lag_72h",
+    "aqi_roll_mean_6h",
+    "aqi_roll_std_6h",
+    "aqi_roll_max_6h",
+    "aqi_roll_min_6h",
+    "pm2_5_roll_mean_6h",
+    "pm10_roll_mean_6h",
+    "aqi_roll_mean_12h",
+    "aqi_roll_std_12h",
+    "aqi_roll_max_12h",
+    "aqi_roll_min_12h",
+    "pm2_5_roll_mean_12h",
+    "pm10_roll_mean_12h",
+    "aqi_roll_mean_24h",
+    "aqi_roll_std_24h",
+    "aqi_roll_max_24h",
+    "aqi_roll_min_24h",
+    "pm2_5_roll_mean_24h",
+    "pm10_roll_mean_24h",
+    "aqi_roll_mean_72h",
+    "aqi_roll_std_72h",
+    "aqi_roll_max_72h",
+    "aqi_roll_min_72h",
+    "pm2_5_roll_mean_72h",
+    "pm10_roll_mean_72h",
+    "aqi_change_1h",
+    "aqi_change_3h",
+    "aqi_change_24h",
+    "aqi_change_rate_24h",
+    "aqi_pct_change_24h",
+    "aqi_accel",
+    "aqi_vs_24h_mean",
+    "pm_ratio",
+    "wind_u",
+    "wind_v",
+    "wind_speed_roll_24h",
+    "stagnation",
+    "blh_roll_mean_24h",
+    "blh_min_24h",
+    "ventilation_index",
+    "ventilation_roll_24h",
+    "dust_change_24h",
+    "temp_humidity",
+    "temp_range_24h",
+    "temperature_fut_24h",
+    "humidity_fut_24h",
+    "pressure_fut_24h",
+    "wind_speed_fut_24h",
+    "precipitation_fut_24h",
+    "boundary_layer_height_fut_24h",
+    "temperature_fut_48h",
+    "humidity_fut_48h",
+    "pressure_fut_48h",
+    "wind_speed_fut_48h",
+    "precipitation_fut_48h",
+    "boundary_layer_height_fut_48h",
+    "temperature_fut_72h",
+    "humidity_fut_72h",
+    "pressure_fut_72h",
+    "wind_speed_fut_72h",
+    "precipitation_fut_72h",
+    "boundary_layer_height_fut_72h",
+    "ventilation_fut_24h",
+    "ventilation_fut_48h",
+    "ventilation_fut_72h"
+  ],
+  "target_columns": [
+    "aqi_t_plus_24h",
+    "aqi_t_plus_48h",
+    "aqi_t_plus_72h"
+  ],
+  "horizons_h": [
+    24,
+    48,
+    72
+  ],
+  "n_train": 10121,
+  "n_test": 504,
+  "train_start": "2025-09-05 16:00:00+00:00",
+  "train_end": "2026-11-06 02:00:00+00:00",
+  "test_start": "2026-11-06 03:00:00+00:00",
+  "test_end": "2026-11-27 02:00:00+00:00",
+  "city": "Karachi",
+  "data_source": "openmeteo",
+  "uses_future_weather": true,
+  "future_weather_caveat": "Trained on observed weather shifted backwards (perfect prog). Serving uses a real Open-Meteo forecast, which carries error, so live accuracy is expected to sit below these hold-out metrics.",
+  "feature_store": "local",
+  "trained_at": "2026-11-30T12:04:35.170932+00:00",
+  "git_sha": "ffe7550",
+  "shap_top_features": [
+    {
+      "feature": "pm2_5",
+      "mean_abs_shap": 3.872738080378095,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "temp_humidity",
+      "mean_abs_shap": 1.9682535269980717,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "no2_lag_1h",
+      "mean_abs_shap": 1.839453173621555,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "pm2_5_roll_mean_72h",
+      "mean_abs_shap": 1.471054796410829,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "boundary_layer_height_fut_24h",
+      "mean_abs_shap": 0.9937905187372269,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "pm_ratio",
+      "mean_abs_shap": 0.9626281629459467,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "o3_lag_24h",
+      "mean_abs_shap": 0.7384150057529565,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "o3_lag_3h",
+      "mean_abs_shap": 0.6588151333125352,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "humidity",
+      "mean_abs_shap": 0.4863451079140212,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "wind_speed_fut_24h",
+      "mean_abs_shap": 0.44820374314127726,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "no2_lag_6h",
+      "mean_abs_shap": 0.4267270239938759,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "o3",
+      "mean_abs_shap": 0.4230499383993949,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "aqi_lag_24h",
+      "mean_abs_shap": 0.3883351727518315,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "wind_direction",
+      "mean_abs_shap": 0.36916174127359785,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "boundary_layer_height_fut_72h",
+      "mean_abs_shap": 0.3556888128700904,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "pressure_fut_72h",
+      "mean_abs_shap": 0.3504565836996304,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "dust",
+      "mean_abs_shap": 0.34431325272941576,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "aqi_lag_72h",
+      "mean_abs_shap": 0.3422066000768009,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "aqi_roll_mean_6h",
+      "mean_abs_shap": 0.32644647260714493,
+      "direction": "neutral"
+    },
+    {
+      "feature": "no2",
+      "mean_abs_shap": 0.3242860834445407,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "boundary_layer_height_fut_48h",
+      "mean_abs_shap": 0.32265795838168443,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "aqi_roll_max_24h",
+      "mean_abs_shap": 0.30867711174422535,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "pm10",
+      "mean_abs_shap": 0.30842340915122307,
+      "direction": "neutral"
+    },
+    {
+      "feature": "boundary_layer_height_lag_12h",
+      "mean_abs_shap": 0.30217396313184947,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "aqi_roll_std_12h",
+      "mean_abs_shap": 0.3007697773560582,
+      "direction": "decreases_aqi"
+    }
+  ],
+  "version": "v0087",
+  "registered_at": "2026-11-30T12:09:26.600519+00:00",
+  "registry": "local"
+}
