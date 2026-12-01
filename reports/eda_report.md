@@ -1,16 +1,16 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-11-30 12:09 UTC from 10,697 hourly
-observations spanning 450.4 days (2025-09-05 to 2026-11-30,
+_Generated 2026-12-01 19:50 UTC from 10,708 hourly
+observations spanning 450.9 days (2025-09-05 to 2026-11-30,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
 
 | Statistic | Value |
 | --- | --- |
-| Mean AQI | 89.6 |
+| Mean AQI | 89.7 |
 | Median AQI | 84.0 |
-| Std. deviation | 21.6 |
+| Std. deviation | 21.5 |
 | 95th percentile | 134.0 |
 | Range | 41.0 -- 165.0 |
 | Hours at or above the alert threshold (150) | 236 (2.2%) |
@@ -44,7 +44,7 @@ lets them dominate the gradient.
 | 3 h | 0.953 |
 | 12 h | 0.846 |
 | 24 h | 0.724 |
-| 48 h | 0.563 |
+| 48 h | 0.562 |
 | 72 h | 0.455 |
 | 168 h | 0.329 |
 
@@ -62,11 +62,11 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 | `pm2_5` | +0.720 |
 | `so2` | +0.543 |
 | `pressure` | +0.488 |
-| `co` | +0.467 |
+| `co` | +0.466 |
 | `wind_speed` | -0.416 |
-| `no2` | +0.391 |
+| `no2` | +0.390 |
 | `humidity` | -0.364 |
-| `temperature` | -0.288 |
+| `temperature` | -0.287 |
 
 Wind speed is the dominant meteorological control: stagnant air traps
 particulates near the surface. That relationship motivates the `stagnation`
