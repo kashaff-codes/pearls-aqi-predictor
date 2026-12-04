@@ -5,27 +5,27 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-04T10:32:31.986324+00:00",
-  "as_of": "2026-12-04T10:00:00+00:00",
+  "generated_at": "2026-12-04T19:38:07.684701+00:00",
+  "as_of": "2026-12-04T19:00:00+00:00",
   "current": {
     "aqi": 174.0,
     "category": "Unhealthy",
     "color": "#ff0000",
     "dominant_pollutant": "pm2_5",
-    "pm2_5": 81.5,
-    "pm10": 83.1,
-    "temperature": 26.7,
-    "humidity": 33.0,
-    "wind_speed": 11.5
+    "pm2_5": 87.5,
+    "pm10": 89.9,
+    "temperature": 22.1,
+    "humidity": 65.0,
+    "wind_speed": 6.2
   },
   "forecast": [
     {
       "horizon_hours": 24,
       "horizon_days": 1,
-      "valid_at": "2026-12-05T10:00:00+00:00",
-      "aqi": 162.2,
-      "aqi_lower": 146.4,
-      "aqi_upper": 178.1,
+      "valid_at": "2026-12-05T19:00:00+00:00",
+      "aqi": 152.5,
+      "aqi_lower": 136.6,
+      "aqi_upper": 168.3,
       "interval": "80%",
       "category": "Unhealthy",
       "color": "#ff0000",
@@ -35,10 +35,10 @@
     {
       "horizon_hours": 48,
       "horizon_days": 2,
-      "valid_at": "2026-12-06T10:00:00+00:00",
-      "aqi": 119.0,
-      "aqi_lower": 101.3,
-      "aqi_upper": 136.7,
+      "valid_at": "2026-12-06T19:00:00+00:00",
+      "aqi": 111.2,
+      "aqi_lower": 93.4,
+      "aqi_upper": 128.9,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
@@ -48,10 +48,10 @@
     {
       "horizon_hours": 72,
       "horizon_days": 3,
-      "valid_at": "2026-12-07T10:00:00+00:00",
-      "aqi": 124.2,
-      "aqi_lower": 105.5,
-      "aqi_upper": 142.8,
+      "valid_at": "2026-12-07T19:00:00+00:00",
+      "aqi": 123.1,
+      "aqi_lower": 104.5,
+      "aqi_upper": 141.8,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
@@ -70,15 +70,15 @@
   "alerts": [
     {
       "kind": "forecast",
-      "aqi": 162.2,
+      "aqi": 152.5,
       "category": "Unhealthy",
       "severity": 3,
       "horizon_hours": 24,
-      "when": "2026-12-05T10:00:00+00:00",
+      "when": "2026-12-05T19:00:00+00:00",
       "threshold": 150,
-      "message": "\ud83d\udd34 Karachi: AQI 162 (Unhealthy) forecast 24h ahead",
+      "message": "\ud83d\udd34 Karachi: AQI 152 (Unhealthy) forecast 24h ahead",
       "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
-      "raised_at": "2026-12-04T10:32:31.983277+00:00"
+      "raised_at": "2026-12-04T19:38:07.682016+00:00"
     }
   ],
   "data_source": "openmeteo"
