@@ -1738,5 +1738,17 @@
     "message": "\ud83d\udfe0 Karachi: AQI 150 (Unhealthy for Sensitive Groups) right now",
     "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
     "raised_at": "2026-10-18T13:02:12.968592+00:00"
+  },
+  {
+    "kind": "forecast",
+    "aqi": 164.1,
+    "category": "Unhealthy",
+    "severity": 3,
+    "horizon_hours": 24,
+    "when": "2026-12-05T03:00:00+00:00",
+    "threshold": 150,
+    "message": "\ud83d\udd34 Karachi: AQI 164 (Unhealthy) forecast 24h ahead",
+    "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
+    "raised_at": "2026-12-04T03:34:40.432530+00:00"
   }
 ]
