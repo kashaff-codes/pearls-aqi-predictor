@@ -4,7 +4,7 @@
     "severity": 2
   },
   "observation:now:Unhealthy": {
-    "sent_at": "2026-12-04T19:38:06.011849+00:00",
+    "sent_at": "2026-12-05T02:18:21.152678+00:00",
     "severity": 3
   },
   "observation:now:Hazardous": {
