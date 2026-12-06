@@ -1,19 +1,19 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-12-05 11:08 UTC from 10,817 hourly
-observations spanning 455.4 days (2025-09-05 to 2026-12-05,
+_Generated 2026-12-06 10:49 UTC from 10,848 hourly
+observations spanning 456.7 days (2025-09-05 to 2026-12-06,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
 
 | Statistic | Value |
 | --- | --- |
-| Mean AQI | 90.0 |
+| Mean AQI | 90.2 |
 | Median AQI | 85.0 |
-| Std. deviation | 22.0 |
+| Std. deviation | 22.1 |
 | 95th percentile | 135.0 |
 | Range | 41.0 -- 177.0 |
-| Hours at or above the alert threshold (150) | 270 (2.5%) |
+| Hours at or above the alert threshold (150) | 283 (2.6%) |
 | Most frequent dominant pollutant | `pm2_5` |
 | Missing raw pollutant readings | 0.0% |
 
@@ -26,27 +26,27 @@ lets them dominate the gradient.
 ## 2. Temporal structure
 
 * **Daily cycle.** AQI peaks around **18:00 local**
-  (94.7) and bottoms out at **09:00 local**
-  (89.1) -- a swing of
-  5.6 AQI points. Hour-of-day is
+  (94.8) and bottoms out at **09:00 local**
+  (89.3) -- a swing of
+  5.5 AQI points. Hour-of-day is
   therefore encoded cyclically (sin/cos) so that 23:00 and 00:00 sit next to each
   other in feature space.
-* **Weekly cycle.** Wednesday is the worst day on average,
+* **Weekly cycle.** Saturday is the worst day on average,
   consistent with a traffic-driven component.
 * **Seasonal cycle.** December is the dirtiest month
-  (111.4) and August the cleanest.
+  (111.9) and August the cleanest.
 
 ## 3. Autocorrelation -- the case for the lag window
 
 | Lag | Autocorrelation |
 | --- | --- |
-| 1 h | 0.991 |
+| 1 h | 0.992 |
 | 3 h | 0.955 |
-| 12 h | 0.850 |
-| 24 h | 0.727 |
-| 48 h | 0.560 |
-| 72 h | 0.452 |
-| 168 h | 0.327 |
+| 12 h | 0.849 |
+| 24 h | 0.724 |
+| 48 h | 0.557 |
+| 72 h | 0.451 |
+| 168 h | 0.323 |
 
 Correlation stays materially above zero out to 72 hours, and there is a local
 bump at 24 h from the daily cycle. Both observations are baked directly into the
@@ -59,14 +59,14 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 
 | Variable | Correlation with AQI |
 | --- | --- |
-| `pm2_5` | +0.733 |
-| `so2` | +0.543 |
-| `pressure` | +0.490 |
-| `co` | +0.467 |
-| `wind_speed` | -0.420 |
-| `no2` | +0.392 |
-| `humidity` | -0.368 |
-| `temperature` | -0.293 |
+| `pm2_5` | +0.727 |
+| `so2` | +0.536 |
+| `pressure` | +0.489 |
+| `co` | +0.464 |
+| `wind_speed` | -0.419 |
+| `no2` | +0.389 |
+| `humidity` | -0.364 |
+| `temperature` | -0.291 |
 
 Wind speed is the dominant meteorological control: stagnant air traps
 particulates near the surface. That relationship motivates the `stagnation`
