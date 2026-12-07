@@ -5,7 +5,7 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-07T11:05:55.980397+00:00",
+  "generated_at": "2026-12-07T11:59:34.562543+00:00",
   "as_of": "2026-12-07T11:00:00+00:00",
   "current": {
     "aqi": 92.0,
@@ -23,49 +23,49 @@
       "horizon_hours": 24,
       "horizon_days": 1,
       "valid_at": "2026-12-08T11:00:00+00:00",
-      "aqi": 89.8,
-      "aqi_lower": 70.6,
-      "aqi_upper": 109.0,
+      "aqi": 89.9,
+      "aqi_lower": 69.9,
+      "aqi_upper": 109.8,
       "interval": "80%",
       "category": "Moderate",
       "color": "#ffff00",
       "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
-      "model_rmse": 14.99
+      "model_rmse": 15.55
     },
     {
       "horizon_hours": 48,
       "horizon_days": 2,
       "valid_at": "2026-12-09T11:00:00+00:00",
-      "aqi": 83.8,
-      "aqi_lower": 55.6,
-      "aqi_upper": 111.9,
+      "aqi": 83.7,
+      "aqi_lower": 54.2,
+      "aqi_upper": 113.3,
       "interval": "80%",
       "category": "Moderate",
       "color": "#ffff00",
       "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
-      "model_rmse": 22.0
+      "model_rmse": 23.07
     },
     {
       "horizon_hours": 72,
       "horizon_days": 3,
       "valid_at": "2026-12-10T11:00:00+00:00",
-      "aqi": 82.3,
-      "aqi_lower": 53.4,
-      "aqi_upper": 111.3,
+      "aqi": 82.5,
+      "aqi_lower": 53.0,
+      "aqi_upper": 112.0,
       "interval": "80%",
       "category": "Moderate",
       "color": "#ffff00",
       "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
-      "model_rmse": 22.57
+      "model_rmse": 23.0
     }
   ],
   "model": {
     "name": "ridge",
-    "version": "v0092",
-    "trained_at": "2026-12-06T10:43:28.791147+00:00",
-    "rmse": 20.152228262093136,
-    "mae": 14.44206974438386,
-    "r2": 0.15359091373190256
+    "version": "v0093",
+    "trained_at": "2026-12-07T11:55:34.147084+00:00",
+    "rmse": 20.842213798660612,
+    "mae": 15.231821098687798,
+    "r2": 0.20539597636807164
   },
   "alerts": [],
   "data_source": "openmeteo"
