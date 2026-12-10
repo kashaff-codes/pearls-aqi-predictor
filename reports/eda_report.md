@@ -1,7 +1,7 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-12-09 15:22 UTC from 10,921 hourly
-observations spanning 459.8 days (2025-09-05 to 2026-12-09,
+_Generated 2026-12-10 17:12 UTC from 10,951 hourly
+observations spanning 461.0 days (2025-09-05 to 2026-12-10,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
@@ -10,7 +10,7 @@ observations spanning 459.8 days (2025-09-05 to 2026-12-09,
 | --- | --- |
 | Mean AQI | 90.1 |
 | Median AQI | 85.0 |
-| Std. deviation | 22.1 |
+| Std. deviation | 22.0 |
 | 95th percentile | 135.0 |
 | Range | 41.0 -- 177.0 |
 | Hours at or above the alert threshold (150) | 283 (2.6%) |
@@ -26,15 +26,15 @@ lets them dominate the gradient.
 ## 2. Temporal structure
 
 * **Daily cycle.** AQI peaks around **18:00 local**
-  (94.8) and bottoms out at **09:00 local**
+  (94.7) and bottoms out at **09:00 local**
   (89.3) -- a swing of
-  5.5 AQI points. Hour-of-day is
+  5.4 AQI points. Hour-of-day is
   therefore encoded cyclically (sin/cos) so that 23:00 and 00:00 sit next to each
   other in feature space.
 * **Weekly cycle.** Saturday is the worst day on average,
   consistent with a traffic-driven component.
 * **Seasonal cycle.** December is the dirtiest month
-  (110.1) and August the cleanest.
+  (109.5) and August the cleanest.
 
 ## 3. Autocorrelation -- the case for the lag window
 
@@ -42,11 +42,11 @@ lets them dominate the gradient.
 | --- | --- |
 | 1 h | 0.992 |
 | 3 h | 0.955 |
-| 12 h | 0.849 |
-| 24 h | 0.721 |
+| 12 h | 0.848 |
+| 24 h | 0.720 |
 | 48 h | 0.546 |
 | 72 h | 0.438 |
-| 168 h | 0.322 |
+| 168 h | 0.321 |
 
 Correlation stays materially above zero out to 72 hours, and there is a local
 bump at 24 h from the daily cycle. Both observations are baked directly into the
@@ -59,12 +59,12 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 
 | Variable | Correlation with AQI |
 | --- | --- |
-| `pm2_5` | +0.727 |
+| `pm2_5` | +0.726 |
 | `so2` | +0.535 |
-| `pressure` | +0.488 |
+| `pressure` | +0.487 |
 | `co` | +0.461 |
 | `wind_speed` | -0.415 |
-| `no2` | +0.388 |
+| `no2` | +0.387 |
 | `humidity` | -0.363 |
 | `temperature` | -0.290 |
 
