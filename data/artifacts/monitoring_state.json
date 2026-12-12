@@ -3,9 +3,9 @@
   "model_rmse": 22.10185505328848,
   "model_mae": 16.295693455832005,
   "model_r2": 0.19004187337056166,
-  "updated_at": "2026-12-11T18:37:37.965959+00:00",
+  "updated_at": "2026-12-12T02:14:16.088681+00:00",
   "training_last_success": "2026-12-11T18:37:37.965890+00:00",
   "training_last_duration_s": 304.0,
-  "feature_last_success": "2026-12-11T08:21:42.705119+00:00",
-  "feature_last_duration_s": 0.94
+  "feature_last_success": "2026-12-12T02:14:16.088580+00:00",
+  "feature_last_duration_s": 0.84
 }
