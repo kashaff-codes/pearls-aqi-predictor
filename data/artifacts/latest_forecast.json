@@ -5,67 +5,67 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-13T07:22:49.239148+00:00",
-  "as_of": "2026-12-13T07:00:00+00:00",
+  "generated_at": "2026-12-13T16:33:36.325004+00:00",
+  "as_of": "2026-12-13T16:00:00+00:00",
   "current": {
-    "aqi": 121.0,
-    "category": "Unhealthy for Sensitive Groups",
-    "color": "#ff7e00",
+    "aqi": 96.0,
+    "category": "Moderate",
+    "color": "#ffff00",
     "dominant_pollutant": "pm2_5",
-    "pm2_5": 29.5,
-    "pm10": 46.8,
-    "temperature": 25.1,
-    "humidity": 40.0,
-    "wind_speed": 2.6
+    "pm2_5": 27.7,
+    "pm10": 34.9,
+    "temperature": 21.0,
+    "humidity": 38.0,
+    "wind_speed": 6.4
   },
   "forecast": [
     {
       "horizon_hours": 24,
       "horizon_days": 1,
-      "valid_at": "2026-12-14T07:00:00+00:00",
-      "aqi": 106.1,
-      "aqi_lower": 83.5,
-      "aqi_upper": 128.7,
+      "valid_at": "2026-12-14T16:00:00+00:00",
+      "aqi": 93.8,
+      "aqi_lower": 72.4,
+      "aqi_upper": 115.3,
       "interval": "80%",
-      "category": "Unhealthy for Sensitive Groups",
-      "color": "#ff7e00",
-      "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 17.65
+      "category": "Moderate",
+      "color": "#ffff00",
+      "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
+      "model_rmse": 16.72
     },
     {
       "horizon_hours": 48,
       "horizon_days": 2,
-      "valid_at": "2026-12-15T07:00:00+00:00",
-      "aqi": 98.0,
-      "aqi_lower": 68.3,
-      "aqi_upper": 127.8,
+      "valid_at": "2026-12-15T16:00:00+00:00",
+      "aqi": 89.4,
+      "aqi_lower": 59.9,
+      "aqi_upper": 118.9,
       "interval": "80%",
       "category": "Moderate",
       "color": "#ffff00",
       "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
-      "model_rmse": 23.22
+      "model_rmse": 23.01
     },
     {
       "horizon_hours": 72,
       "horizon_days": 3,
-      "valid_at": "2026-12-16T07:00:00+00:00",
-      "aqi": 81.7,
-      "aqi_lower": 50.8,
-      "aqi_upper": 112.7,
+      "valid_at": "2026-12-16T16:00:00+00:00",
+      "aqi": 71.6,
+      "aqi_lower": 40.3,
+      "aqi_upper": 102.8,
       "interval": "80%",
       "category": "Moderate",
       "color": "#ffff00",
       "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
-      "model_rmse": 24.14
+      "model_rmse": 24.37
     }
   ],
   "model": {
     "name": "ridge",
-    "version": "v0098",
-    "trained_at": "2026-12-12T17:11:10.761895+00:00",
-    "rmse": 21.859062875688007,
-    "mae": 16.00921838222935,
-    "r2": 0.231894965032139
+    "version": "v0099",
+    "trained_at": "2026-12-13T16:27:15.933958+00:00",
+    "rmse": 21.62636352093093,
+    "mae": 15.778025279967196,
+    "r2": 0.27997801166487096
   },
   "alerts": [],
   "data_source": "openmeteo"

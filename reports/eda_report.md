@@ -1,7 +1,7 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-12-12 17:16 UTC from 10,985 hourly
-observations spanning 462.4 days (2025-09-05 to 2026-12-12,
+_Generated 2026-12-13 16:33 UTC from 11,014 hourly
+observations spanning 463.6 days (2025-09-05 to 2026-12-13,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
@@ -26,7 +26,7 @@ lets them dominate the gradient.
 ## 2. Temporal structure
 
 * **Daily cycle.** AQI peaks around **18:00 local**
-  (94.7) and bottoms out at **06:00 local**
+  (94.7) and bottoms out at **09:00 local**
   (89.3) -- a swing of
   5.4 AQI points. Hour-of-day is
   therefore encoded cyclically (sin/cos) so that 23:00 and 00:00 sit next to each
@@ -34,7 +34,7 @@ lets them dominate the gradient.
 * **Weekly cycle.** Saturday is the worst day on average,
   consistent with a traffic-driven component.
 * **Seasonal cycle.** December is the dirtiest month
-  (108.2) and August the cleanest.
+  (108.4) and August the cleanest.
 
 ## 3. Autocorrelation -- the case for the lag window
 
@@ -42,10 +42,10 @@ lets them dominate the gradient.
 | --- | --- |
 | 1 h | 0.992 |
 | 3 h | 0.955 |
-| 12 h | 0.848 |
-| 24 h | 0.720 |
-| 48 h | 0.546 |
-| 72 h | 0.438 |
+| 12 h | 0.847 |
+| 24 h | 0.716 |
+| 48 h | 0.542 |
+| 72 h | 0.437 |
 | 168 h | 0.305 |
 
 Correlation stays materially above zero out to 72 hours, and there is a local
@@ -59,14 +59,14 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 
 | Variable | Correlation with AQI |
 | --- | --- |
-| `pm2_5` | +0.726 |
+| `pm2_5` | +0.725 |
 | `so2` | +0.536 |
-| `pressure` | +0.485 |
+| `pressure` | +0.486 |
 | `co` | +0.459 |
-| `wind_speed` | -0.413 |
-| `no2` | +0.387 |
+| `wind_speed` | -0.415 |
+| `no2` | +0.388 |
 | `humidity` | -0.363 |
-| `temperature` | -0.288 |
+| `temperature` | -0.291 |
 
 Wind speed is the dominant meteorological control: stagnant air traps
 particulates near the surface. That relationship motivates the `stagnation`
