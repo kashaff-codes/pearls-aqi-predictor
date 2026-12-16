@@ -5,67 +5,67 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-16T04:57:40.116383+00:00",
-  "as_of": "2026-12-16T04:00:00+00:00",
+  "generated_at": "2026-12-16T13:45:59.131130+00:00",
+  "as_of": "2026-12-16T13:00:00+00:00",
   "current": {
-    "aqi": 89.0,
+    "aqi": 80.0,
     "category": "Moderate",
     "color": "#ffff00",
     "dominant_pollutant": "pm2_5",
-    "pm2_5": 26.5,
-    "pm10": 31.3,
-    "temperature": 20.4,
-    "humidity": 75.0,
-    "wind_speed": 4.8
+    "pm2_5": 24.6,
+    "pm10": 46.6,
+    "temperature": 23.1,
+    "humidity": 68.0,
+    "wind_speed": 7.9
   },
   "forecast": [
     {
       "horizon_hours": 24,
       "horizon_days": 1,
-      "valid_at": "2026-12-17T04:00:00+00:00",
-      "aqi": 87.2,
-      "aqi_lower": 64.7,
-      "aqi_upper": 109.8,
+      "valid_at": "2026-12-17T13:00:00+00:00",
+      "aqi": 96.1,
+      "aqi_lower": 73.3,
+      "aqi_upper": 119.0,
       "interval": "80%",
       "category": "Moderate",
       "color": "#ffff00",
       "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
-      "model_rmse": 17.62
+      "model_rmse": 17.84
     },
     {
       "horizon_hours": 48,
       "horizon_days": 2,
-      "valid_at": "2026-12-18T04:00:00+00:00",
-      "aqi": 106.3,
+      "valid_at": "2026-12-18T13:00:00+00:00",
+      "aqi": 106.6,
       "aqi_lower": 76.1,
-      "aqi_upper": 136.4,
+      "aqi_upper": 137.0,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 23.52
+      "model_rmse": 23.76
     },
     {
       "horizon_hours": 72,
       "horizon_days": 3,
-      "valid_at": "2026-12-19T04:00:00+00:00",
-      "aqi": 102.3,
-      "aqi_lower": 71.2,
-      "aqi_upper": 133.4,
+      "valid_at": "2026-12-19T13:00:00+00:00",
+      "aqi": 112.2,
+      "aqi_lower": 81.3,
+      "aqi_upper": 143.1,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 24.29
+      "model_rmse": 24.1
     }
   ],
   "model": {
     "name": "ridge",
-    "version": "v0101",
-    "trained_at": "2026-12-15T21:59:54.156612+00:00",
-    "rmse": 22.010344075274606,
-    "mae": 16.087401410627702,
-    "r2": 0.2685378617531153
+    "version": "v0102",
+    "trained_at": "2026-12-16T13:40:43.902028+00:00",
+    "rmse": 22.089860830658758,
+    "mae": 16.20988074317341,
+    "r2": 0.2502735587933439
   },
   "alerts": [],
   "data_source": "openmeteo"
