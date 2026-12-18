@@ -1,7 +1,7 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-12-17 08:50 UTC from 11,106 hourly
-observations spanning 467.5 days (2025-09-05 to 2026-12-17,
+_Generated 2026-12-18 08:42 UTC from 11,134 hourly
+observations spanning 468.6 days (2025-09-05 to 2026-12-18,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
@@ -26,7 +26,7 @@ lets them dominate the gradient.
 ## 2. Temporal structure
 
 * **Daily cycle.** AQI peaks around **18:00 local**
-  (94.7) and bottoms out at **09:00 local**
+  (94.7) and bottoms out at **23:00 local**
   (89.4) -- a swing of
   5.3 AQI points. Hour-of-day is
   therefore encoded cyclically (sin/cos) so that 23:00 and 00:00 sit next to each
@@ -43,10 +43,10 @@ lets them dominate the gradient.
 | 1 h | 0.992 |
 | 3 h | 0.955 |
 | 12 h | 0.846 |
-| 24 h | 0.714 |
+| 24 h | 0.713 |
 | 48 h | 0.541 |
-| 72 h | 0.434 |
-| 168 h | 0.304 |
+| 72 h | 0.435 |
+| 168 h | 0.302 |
 
 Correlation stays materially above zero out to 72 hours, and there is a local
 bump at 24 h from the daily cycle. Both observations are baked directly into the
@@ -62,11 +62,11 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 | `pm2_5` | +0.723 |
 | `so2` | +0.536 |
 | `pressure` | +0.487 |
-| `co` | +0.457 |
+| `co` | +0.458 |
 | `wind_speed` | -0.416 |
-| `no2` | +0.386 |
+| `no2` | +0.385 |
 | `humidity` | -0.365 |
-| `temperature` | -0.291 |
+| `temperature` | -0.292 |
 
 Wind speed is the dominant meteorological control: stagnant air traps
 particulates near the surface. That relationship motivates the `stagnation`
