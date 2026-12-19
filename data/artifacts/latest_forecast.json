@@ -5,27 +5,27 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-19T19:35:27.852930+00:00",
-  "as_of": "2026-12-19T19:00:00+00:00",
+  "generated_at": "2026-12-19T22:50:32.351001+00:00",
+  "as_of": "2026-12-19T22:00:00+00:00",
   "current": {
-    "aqi": 158.0,
+    "aqi": 161.0,
     "category": "Unhealthy",
     "color": "#ff0000",
     "dominant_pollutant": "pm2_5",
-    "pm2_5": 76.4,
-    "pm10": 83.6,
-    "temperature": 19.5,
-    "humidity": 81.0,
-    "wind_speed": 5.3
+    "pm2_5": 70.3,
+    "pm10": 80.6,
+    "temperature": 18.5,
+    "humidity": 75.0,
+    "wind_speed": 6.2
   },
   "forecast": [
     {
       "horizon_hours": 24,
       "horizon_days": 1,
-      "valid_at": "2026-12-20T19:00:00+00:00",
-      "aqi": 130.0,
-      "aqi_lower": 106.9,
-      "aqi_upper": 153.0,
+      "valid_at": "2026-12-20T22:00:00+00:00",
+      "aqi": 137.6,
+      "aqi_lower": 114.6,
+      "aqi_upper": 160.6,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
@@ -35,10 +35,10 @@
     {
       "horizon_hours": 48,
       "horizon_days": 2,
-      "valid_at": "2026-12-21T19:00:00+00:00",
-      "aqi": 122.8,
-      "aqi_lower": 93.0,
-      "aqi_upper": 152.6,
+      "valid_at": "2026-12-21T22:00:00+00:00",
+      "aqi": 132.2,
+      "aqi_lower": 102.4,
+      "aqi_upper": 162.0,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
@@ -48,14 +48,14 @@
     {
       "horizon_hours": 72,
       "horizon_days": 3,
-      "valid_at": "2026-12-22T19:00:00+00:00",
-      "aqi": 136.4,
-      "aqi_lower": 104.5,
-      "aqi_upper": 168.3,
+      "valid_at": "2026-12-22T22:00:00+00:00",
+      "aqi": 155.2,
+      "aqi_lower": 123.4,
+      "aqi_upper": 187.1,
       "interval": "80%",
-      "category": "Unhealthy for Sensitive Groups",
-      "color": "#ff7e00",
-      "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
+      "category": "Unhealthy",
+      "color": "#ff0000",
+      "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
       "model_rmse": 24.87
     }
   ],
@@ -67,6 +67,19 @@
     "mae": 16.069775474042004,
     "r2": 0.25451081128258185
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "kind": "forecast",
+      "aqi": 155.2,
+      "category": "Unhealthy",
+      "severity": 3,
+      "horizon_hours": 72,
+      "when": "2026-12-22T22:00:00+00:00",
+      "threshold": 150,
+      "message": "\ud83d\udd34 Karachi: AQI 155 (Unhealthy) forecast 72h ahead",
+      "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
+      "raised_at": "2026-12-19T22:50:32.348636+00:00"
+    }
+  ],
   "data_source": "openmeteo"
 }
