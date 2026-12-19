@@ -5,7 +5,7 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-19T04:15:37.874847+00:00",
+  "generated_at": "2026-12-19T08:27:06.672260+00:00",
   "as_of": "2026-12-19T04:00:00+00:00",
   "current": {
     "aqi": 154.0,
@@ -23,49 +23,49 @@
       "horizon_hours": 24,
       "horizon_days": 1,
       "valid_at": "2026-12-20T04:00:00+00:00",
-      "aqi": 134.6,
-      "aqi_lower": 111.8,
-      "aqi_upper": 157.5,
+      "aqi": 134.2,
+      "aqi_lower": 111.2,
+      "aqi_upper": 157.3,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 17.82
+      "model_rmse": 17.97
     },
     {
       "horizon_hours": 48,
       "horizon_days": 2,
       "valid_at": "2026-12-21T04:00:00+00:00",
-      "aqi": 124.8,
+      "aqi": 124.6,
       "aqi_lower": 94.9,
-      "aqi_upper": 154.7,
+      "aqi_upper": 154.4,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 23.33
+      "model_rmse": 23.22
     },
     {
       "horizon_hours": 72,
       "horizon_days": 3,
       "valid_at": "2026-12-22T04:00:00+00:00",
-      "aqi": 113.0,
-      "aqi_lower": 82.3,
-      "aqi_upper": 143.8,
+      "aqi": 113.2,
+      "aqi_lower": 81.4,
+      "aqi_upper": 145.1,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 24.0
+      "model_rmse": 24.87
     }
   ],
   "model": {
     "name": "ridge",
-    "version": "v0104",
-    "trained_at": "2026-12-18T08:38:24.207296+00:00",
-    "rmse": 21.8914545520605,
-    "mae": 15.865018090851473,
-    "r2": 0.24876103629162225
+    "version": "v0105",
+    "trained_at": "2026-12-19T08:21:15.955945+00:00",
+    "rmse": 22.218059195739567,
+    "mae": 16.069775474042004,
+    "r2": 0.25451081128258185
   },
   "alerts": [],
   "data_source": "openmeteo"
