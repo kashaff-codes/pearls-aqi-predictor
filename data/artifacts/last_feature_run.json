@@ -1,26 +1,26 @@
 {
-  "run_at": "2026-12-18T23:24:43.529878+00:00",
-  "duration_s": 0.64,
+  "run_at": "2026-12-19T04:15:35.122459+00:00",
+  "duration_s": 0.96,
   "source_configured": "openmeteo",
   "source_effective": "openmeteo",
   "feature_store": "local",
   "raw_rows": 168,
   "feature_rows_written": 96,
   "feature_count": 138,
-  "window_start": "2026-12-15 00:00:00+00:00",
-  "window_end": "2026-12-18 23:00:00+00:00",
-  "latest_aqi": 152.0,
+  "window_start": "2026-12-15 05:00:00+00:00",
+  "window_end": "2026-12-19 04:00:00+00:00",
+  "latest_aqi": 154.0,
   "dominant_pollutant": "pm2_5",
   "alert": {
     "kind": "observation",
-    "aqi": 152.0,
+    "aqi": 154.0,
     "category": "Unhealthy",
     "severity": 3,
     "horizon_hours": null,
-    "when": "2026-12-18 23:00:00+00:00",
+    "when": "2026-12-19 04:00:00+00:00",
     "threshold": 150,
-    "message": "\ud83d\udd34 Karachi: AQI 152 (Unhealthy) right now",
+    "message": "\ud83d\udd34 Karachi: AQI 154 (Unhealthy) right now",
     "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
-    "raised_at": "2026-12-18T23:24:44.161253+00:00"
+    "raised_at": "2026-12-19T04:15:36.077798+00:00"
   }
 }
