@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-19T15:43:09.072690+00:00",
+  "run_at": "2026-12-19T19:35:24.522327+00:00",
   "duration_s": 0.75,
   "source_configured": "openmeteo",
   "source_effective": "openmeteo",
@@ -7,8 +7,8 @@
   "raw_rows": 168,
   "feature_rows_written": 96,
   "feature_count": 138,
-  "window_start": "2026-12-15 16:00:00+00:00",
-  "window_end": "2026-12-19 15:00:00+00:00",
+  "window_start": "2026-12-15 20:00:00+00:00",
+  "window_end": "2026-12-19 19:00:00+00:00",
   "latest_aqi": 158.0,
   "dominant_pollutant": "pm2_5",
   "alert": {
@@ -17,10 +17,10 @@
     "category": "Unhealthy",
     "severity": 3,
     "horizon_hours": null,
-    "when": "2026-12-19 15:00:00+00:00",
+    "when": "2026-12-19 19:00:00+00:00",
     "threshold": 150,
     "message": "\ud83d\udd34 Karachi: AQI 158 (Unhealthy) right now",
     "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
-    "raised_at": "2026-12-19T15:43:09.814358+00:00"
+    "raised_at": "2026-12-19T19:35:25.273187+00:00"
   }
 }
