@@ -1918,5 +1918,29 @@
     "message": "\ud83d\udd34 Karachi: AQI 161 (Unhealthy) right now",
     "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
     "raised_at": "2026-12-20T01:43:25.761863+00:00"
+  },
+  {
+    "kind": "observation",
+    "aqi": 163.0,
+    "category": "Unhealthy",
+    "severity": 3,
+    "horizon_hours": null,
+    "when": "2026-12-20 07:00:00+00:00",
+    "threshold": 150,
+    "message": "\ud83d\udd34 Karachi: AQI 163 (Unhealthy) right now",
+    "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
+    "raised_at": "2026-12-20T07:42:21.697525+00:00"
+  },
+  {
+    "kind": "forecast",
+    "aqi": 159.0,
+    "category": "Unhealthy",
+    "severity": 3,
+    "horizon_hours": 24,
+    "when": "2026-12-21T07:00:00+00:00",
+    "threshold": 150,
+    "message": "\ud83d\udd34 Karachi: AQI 159 (Unhealthy) forecast 24h ahead",
+    "advice": "Everyone should reduce prolonged outdoor exertion. Sensitive groups should stay indoors.",
+    "raised_at": "2026-12-20T07:42:22.874046+00:00"
   }
 ]
