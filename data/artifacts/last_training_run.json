@@ -1,12 +1,12 @@
 {
-  "version": "v0107",
+  "version": "v0108",
   "best_model": "ridge",
-  "test_rmse": 25.32,
-  "test_mae": 18.247,
-  "test_r2": 0.2146,
-  "baseline_rmse": 36.454,
-  "improvement_over_baseline_pct": 30.5,
+  "test_rmse": 26.116,
+  "test_mae": 19.012,
+  "test_r2": 0.2159,
+  "baseline_rmse": 36.906,
+  "improvement_over_baseline_pct": 29.2,
   "models_trained": 7,
-  "duration_s": 390.5,
+  "duration_s": 242.5,
   "registry": "local"
 }
