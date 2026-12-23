@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-23T13:15:39.540026+00:00",
-  "duration_s": 1.01,
+  "run_at": "2026-12-23T19:48:31.813676+00:00",
+  "duration_s": 0.86,
   "source_configured": "openmeteo",
   "source_effective": "openmeteo",
   "feature_store": "local",
   "raw_rows": 168,
   "feature_rows_written": 96,
   "feature_count": 138,
-  "window_start": "2026-12-19 14:00:00+00:00",
-  "window_end": "2026-12-23 13:00:00+00:00",
+  "window_start": "2026-12-19 20:00:00+00:00",
+  "window_end": "2026-12-23 19:00:00+00:00",
   "latest_aqi": 124.0,
   "dominant_pollutant": "pm2_5",
   "alert": null
