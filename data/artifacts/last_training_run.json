@@ -1,12 +1,12 @@
 {
-  "version": "v0110",
+  "version": "v0111",
   "best_model": "gradient_boosting",
-  "test_rmse": 26.352,
-  "test_mae": 20.46,
-  "test_r2": 0.2185,
-  "baseline_rmse": 39.133,
-  "improvement_over_baseline_pct": 32.7,
+  "test_rmse": 24.992,
+  "test_mae": 19.588,
+  "test_r2": 0.2767,
+  "baseline_rmse": 38.735,
+  "improvement_over_baseline_pct": 35.5,
   "models_trained": 7,
-  "duration_s": 346.0,
+  "duration_s": 340.8,
   "registry": "local"
 }

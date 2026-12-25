@@ -1,11 +1,11 @@
 {
   "model_name": "gradient_boosting",
-  "model_rmse": 26.351837759885843,
-  "model_mae": 20.45962204449009,
-  "model_r2": 0.21853370412395046,
-  "updated_at": "2026-12-25T05:30:42.384165+00:00",
-  "training_last_success": "2026-12-24T09:15:57.228332+00:00",
-  "training_last_duration_s": 346.0,
+  "model_rmse": 24.99213412116437,
+  "model_mae": 19.58843149925585,
+  "model_r2": 0.2767240281820729,
+  "updated_at": "2026-12-25T09:27:21.432918+00:00",
+  "training_last_success": "2026-12-25T09:27:21.432825+00:00",
+  "training_last_duration_s": 340.8,
   "feature_last_success": "2026-12-25T05:30:42.384028+00:00",
   "feature_last_duration_s": 0.66
 }
