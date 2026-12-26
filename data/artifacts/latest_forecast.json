@@ -5,7 +5,7 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-26T04:55:49.783128+00:00",
+  "generated_at": "2026-12-26T09:01:05.701208+00:00",
   "as_of": "2026-12-26T04:00:00+00:00",
   "current": {
     "aqi": 93.0,
@@ -23,49 +23,49 @@
       "horizon_hours": 24,
       "horizon_days": 1,
       "valid_at": "2026-12-27T04:00:00+00:00",
-      "aqi": 107.5,
-      "aqi_lower": 81.9,
-      "aqi_upper": 133.1,
+      "aqi": 101.5,
+      "aqi_lower": 75.7,
+      "aqi_upper": 127.4,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 19.98
+      "model_rmse": 20.2
     },
     {
       "horizon_hours": 48,
       "horizon_days": 2,
       "valid_at": "2026-12-28T04:00:00+00:00",
-      "aqi": 132.6,
-      "aqi_lower": 97.1,
-      "aqi_upper": 168.0,
+      "aqi": 126.3,
+      "aqi_lower": 95.6,
+      "aqi_upper": 157.1,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 27.64
+      "model_rmse": 23.97
     },
     {
       "horizon_hours": 72,
       "horizon_days": 3,
       "valid_at": "2026-12-29T04:00:00+00:00",
-      "aqi": 113.9,
-      "aqi_lower": 79.8,
-      "aqi_upper": 148.1,
+      "aqi": 115.7,
+      "aqi_lower": 85.0,
+      "aqi_upper": 146.3,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 26.66
+      "model_rmse": 23.9
     }
   ],
   "model": {
-    "name": "gradient_boosting",
-    "version": "v0111",
-    "trained_at": "2026-12-25T09:21:40.647681+00:00",
-    "rmse": 24.99213412116437,
-    "mae": 19.58843149925585,
-    "r2": 0.2767240281820729
+    "name": "xgboost",
+    "version": "v0112",
+    "trained_at": "2026-12-26T08:55:38.693959+00:00",
+    "rmse": 22.757728921444667,
+    "mae": 18.73962175783026,
+    "r2": 0.31396119535962436
   },
   "alerts": [],
   "data_source": "openmeteo"

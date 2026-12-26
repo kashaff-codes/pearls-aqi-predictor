@@ -1,132 +1,132 @@
 {
-  "model": "gradient_boosting",
+  "model": "xgboost",
   "horizon_hours": 24,
   "n_rows_explained": 300,
   "explainer": "TreeExplainer",
   "top_features": [
     {
-      "feature": "day_of_year",
-      "mean_abs_shap": 7.9703939689932914,
-      "direction": "increases_aqi"
-    },
-    {
       "feature": "pm2_5",
-      "mean_abs_shap": 7.423838329016035,
+      "mean_abs_shap": 6.980574607849121,
       "direction": "increases_aqi"
-    },
-    {
-      "feature": "temp_humidity",
-      "mean_abs_shap": 4.274166645356937,
-      "direction": "decreases_aqi"
     },
     {
       "feature": "aqi",
-      "mean_abs_shap": 3.497839873962014,
+      "mean_abs_shap": 5.070407390594482,
       "direction": "increases_aqi"
     },
     {
-      "feature": "ventilation_fut_24h",
-      "mean_abs_shap": 1.2106356472213595,
+      "feature": "day_of_year",
+      "mean_abs_shap": 4.0639424324035645,
+      "direction": "neutral"
+    },
+    {
+      "feature": "temp_humidity",
+      "mean_abs_shap": 3.958815097808838,
       "direction": "decreases_aqi"
-    },
-    {
-      "feature": "pm2_5_roll_mean_12h",
-      "mean_abs_shap": 1.1531743352300694,
-      "direction": "increases_aqi"
     },
     {
       "feature": "aerosol_optical_depth",
-      "mean_abs_shap": 1.1452054940214662,
-      "direction": "increases_aqi"
-    },
-    {
-      "feature": "pressure_fut_72h",
-      "mean_abs_shap": 1.0112063214277498,
-      "direction": "increases_aqi"
-    },
-    {
-      "feature": "wind_speed_fut_24h",
-      "mean_abs_shap": 0.9198581393767006,
-      "direction": "decreases_aqi"
-    },
-    {
-      "feature": "pm2_5_roll_mean_72h",
-      "mean_abs_shap": 0.8440453875700197,
-      "direction": "decreases_aqi"
-    },
-    {
-      "feature": "pm10_roll_mean_72h",
-      "mean_abs_shap": 0.8336263736652585,
-      "direction": "decreases_aqi"
-    },
-    {
-      "feature": "aqi_lag_24h",
-      "mean_abs_shap": 0.684103094414217,
+      "mean_abs_shap": 1.2909051179885864,
       "direction": "increases_aqi"
     },
     {
       "feature": "blh_min_24h",
-      "mean_abs_shap": 0.659740466218844,
+      "mean_abs_shap": 0.900887131690979,
       "direction": "increases_aqi"
     },
     {
-      "feature": "aqi_change_3h",
-      "mean_abs_shap": 0.6529879693318783,
+      "feature": "ventilation_fut_24h",
+      "mean_abs_shap": 0.8946501612663269,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "pm2_5_roll_mean_12h",
+      "mean_abs_shap": 0.7520376443862915,
       "direction": "increases_aqi"
     },
     {
-      "feature": "aqi_pct_change_24h",
-      "mean_abs_shap": 0.6049443765417395,
-      "direction": "decreases_aqi"
+      "feature": "aqi_roll_max_72h",
+      "mean_abs_shap": 0.6508773565292358,
+      "direction": "increases_aqi"
     },
     {
-      "feature": "humidity_fut_24h",
-      "mean_abs_shap": 0.5718839855358289,
-      "direction": "decreases_aqi"
-    },
-    {
-      "feature": "boundary_layer_height_fut_24h",
-      "mean_abs_shap": 0.5600620776837762,
-      "direction": "decreases_aqi"
-    },
-    {
-      "feature": "o3_lag_1h",
-      "mean_abs_shap": 0.4780932142498924,
+      "feature": "aqi_lag_24h",
+      "mean_abs_shap": 0.636176586151123,
       "direction": "increases_aqi"
     },
     {
       "feature": "pressure_fut_48h",
-      "mean_abs_shap": 0.407261516894275,
+      "mean_abs_shap": 0.6211826205253601,
+      "direction": "neutral"
+    },
+    {
+      "feature": "pressure_fut_72h",
+      "mean_abs_shap": 0.593980610370636,
       "direction": "decreases_aqi"
     },
     {
-      "feature": "humidity_fut_48h",
-      "mean_abs_shap": 0.3991572832875411,
+      "feature": "pm2_5_roll_mean_72h",
+      "mean_abs_shap": 0.5630332827568054,
       "direction": "increases_aqi"
+    },
+    {
+      "feature": "temp_range_24h",
+      "mean_abs_shap": 0.5586500763893127,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "pm10_roll_mean_72h",
+      "mean_abs_shap": 0.5339126586914062,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "wind_speed_fut_24h",
+      "mean_abs_shap": 0.48353898525238037,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "ventilation_roll_24h",
+      "mean_abs_shap": 0.465638130903244,
+      "direction": "decreases_aqi"
     },
     {
       "feature": "aqi_roll_std_72h",
-      "mean_abs_shap": 0.3696467010847667,
+      "mean_abs_shap": 0.4521825611591339,
       "direction": "increases_aqi"
     },
     {
-      "feature": "o3_lag_12h",
-      "mean_abs_shap": 0.3491747228379264,
+      "feature": "aqi_change_3h",
+      "mean_abs_shap": 0.43604227900505066,
       "direction": "increases_aqi"
     },
     {
-      "feature": "day_of_week",
-      "mean_abs_shap": 0.3414078674052299,
+      "feature": "dust_change_24h",
+      "mean_abs_shap": 0.41946542263031006,
       "direction": "increases_aqi"
     },
     {
-      "feature": "no2_lag_24h",
-      "mean_abs_shap": 0.3341213200875489,
+      "feature": "boundary_layer_height_fut_24h",
+      "mean_abs_shap": 0.414514422416687,
       "direction": "decreases_aqi"
     },
     {
-      "feature": "dust",
-      "mean_abs_shap": 0.33059479657934343,
+      "feature": "humidity_fut_24h",
+      "mean_abs_shap": 0.4055076837539673,
+      "direction": "decreases_aqi"
+    },
+    {
+      "feature": "day_of_week",
+      "mean_abs_shap": 0.38911375403404236,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "aqi_lag_72h",
+      "mean_abs_shap": 0.3798166513442993,
+      "direction": "increases_aqi"
+    },
+    {
+      "feature": "dust_lag_24h",
+      "mean_abs_shap": 0.36322444677352905,
       "direction": "increases_aqi"
     }
   ]
