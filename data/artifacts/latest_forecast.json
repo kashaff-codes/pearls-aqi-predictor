@@ -5,7 +5,7 @@
     "lat": 24.8607,
     "lon": 67.0011
   },
-  "generated_at": "2026-12-27T08:22:09.886010+00:00",
+  "generated_at": "2026-12-27T09:20:54.050253+00:00",
   "as_of": "2026-12-27T08:00:00+00:00",
   "current": {
     "aqi": 98.0,
@@ -23,49 +23,49 @@
       "horizon_hours": 24,
       "horizon_days": 1,
       "valid_at": "2026-12-28T08:00:00+00:00",
-      "aqi": 107.3,
-      "aqi_lower": 81.4,
-      "aqi_upper": 133.2,
+      "aqi": 102.1,
+      "aqi_lower": 81.1,
+      "aqi_upper": 123.2,
       "interval": "80%",
       "category": "Unhealthy for Sensitive Groups",
       "color": "#ff7e00",
       "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 20.2
+      "model_rmse": 16.44
     },
     {
       "horizon_hours": 48,
       "horizon_days": 2,
       "valid_at": "2026-12-29T08:00:00+00:00",
-      "aqi": 101.6,
-      "aqi_lower": 70.8,
-      "aqi_upper": 132.3,
+      "aqi": 98.5,
+      "aqi_lower": 71.6,
+      "aqi_upper": 125.3,
       "interval": "80%",
-      "category": "Unhealthy for Sensitive Groups",
-      "color": "#ff7e00",
-      "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 23.97
+      "category": "Moderate",
+      "color": "#ffff00",
+      "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
+      "model_rmse": 20.95
     },
     {
       "horizon_hours": 72,
       "horizon_days": 3,
       "valid_at": "2026-12-30T08:00:00+00:00",
-      "aqi": 102.3,
-      "aqi_lower": 71.7,
-      "aqi_upper": 132.9,
+      "aqi": 99.6,
+      "aqi_lower": 70.2,
+      "aqi_upper": 129.0,
       "interval": "80%",
-      "category": "Unhealthy for Sensitive Groups",
-      "color": "#ff7e00",
-      "advice": "Children, older adults and people with heart/lung disease should reduce prolonged outdoor exertion.",
-      "model_rmse": 23.9
+      "category": "Moderate",
+      "color": "#ffff00",
+      "advice": "Unusually sensitive people should consider limiting prolonged exertion outdoors.",
+      "model_rmse": 22.93
     }
   ],
   "model": {
     "name": "xgboost",
-    "version": "v0112",
-    "trained_at": "2026-12-26T08:55:38.693959+00:00",
-    "rmse": 22.757728921444667,
-    "mae": 18.73962175783026,
-    "r2": 0.31396119535962436
+    "version": "v0113",
+    "trained_at": "2026-12-27T09:14:17.443678+00:00",
+    "rmse": 20.29167986930873,
+    "mae": 16.8406526020595,
+    "r2": 0.32987644721768167
   },
   "alerts": [],
   "data_source": "openmeteo"
