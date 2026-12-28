@@ -1,12 +1,12 @@
 {
-  "version": "v0113",
+  "version": "v0114",
   "best_model": "xgboost",
-  "test_rmse": 20.292,
-  "test_mae": 16.841,
-  "test_r2": 0.3299,
-  "baseline_rmse": 36.119,
-  "improvement_over_baseline_pct": 43.8,
+  "test_rmse": 20.041,
+  "test_mae": 16.201,
+  "test_r2": 0.2868,
+  "baseline_rmse": 34.36,
+  "improvement_over_baseline_pct": 41.7,
   "models_trained": 7,
-  "duration_s": 389.9,
+  "duration_s": 245.6,
   "registry": "local"
 }
