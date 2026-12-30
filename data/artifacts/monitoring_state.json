@@ -1,11 +1,11 @@
 {
-  "model_name": "xgboost",
-  "model_rmse": 20.37831897472603,
-  "model_mae": 16.84552369294343,
-  "model_r2": 0.2581678498534454,
-  "updated_at": "2026-12-30T07:41:22.660012+00:00",
-  "training_last_success": "2026-12-29T09:59:23.251744+00:00",
-  "training_last_duration_s": 341.2,
+  "model_name": "ridge",
+  "model_rmse": 21.1571629614806,
+  "model_mae": 15.617966472405351,
+  "model_r2": 0.2471761460209803,
+  "updated_at": "2026-12-30T09:48:10.513487+00:00",
+  "training_last_success": "2026-12-30T09:48:10.513441+00:00",
+  "training_last_duration_s": 275.8,
   "feature_last_success": "2026-12-30T07:41:22.659918+00:00",
   "feature_last_duration_s": 1.9
 }
