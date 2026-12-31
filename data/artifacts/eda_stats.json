@@ -1,9 +1,9 @@
 {
-  "rows": 11422,
-  "span_days": 480.6,
+  "rows": 11441,
+  "span_days": 481.4,
   "coverage_pct": 99.0,
   "start": "2025-09-05 16:00:00+00:00",
-  "end": "2026-12-30 07:00:00+00:00",
+  "end": "2026-12-31 02:00:00+00:00",
   "aqi_mean": 90.7,
   "aqi_median": 85.0,
   "aqi_std": 22.4,
@@ -13,7 +13,7 @@
   "unhealthy_hours": 335,
   "unhealthy_pct": 2.9,
   "category_distribution": {
-    "Moderate": 8354,
+    "Moderate": 8373,
     "Unhealthy for Sensitive Groups": 2726,
     "Unhealthy": 321,
     "Good": 21
@@ -25,7 +25,7 @@
   "cleanest_hour_aqi": 89.9,
   "worst_weekday": 6,
   "worst_month": 12,
-  "worst_month_aqi": 107.8,
+  "worst_month_aqi": 107.3,
   "best_month": 8,
   "missing_pct": 0.0
 }
