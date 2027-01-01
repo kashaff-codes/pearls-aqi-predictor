@@ -1,7 +1,7 @@
 # Exploratory Data Analysis -- Karachi AQI
 
-_Generated 2026-12-31 09:48 UTC from 11,441 hourly
-observations spanning 481.4 days (2025-09-05 to 2026-12-31,
+_Generated 2027-01-01 10:08 UTC from 11,470 hourly
+observations spanning 482.6 days (2025-09-05 to 2027-01-01,
 99.0% hourly coverage)._
 
 ## 1. Air quality profile
@@ -10,7 +10,7 @@ observations spanning 481.4 days (2025-09-05 to 2026-12-31,
 | --- | --- |
 | Mean AQI | 90.7 |
 | Median AQI | 85.0 |
-| Std. deviation | 22.4 |
+| Std. deviation | 22.3 |
 | 95th percentile | 136.0 |
 | Range | 41.0 -- 177.0 |
 | Hours at or above the alert threshold (150) | 335 (2.9%) |
@@ -26,15 +26,15 @@ lets them dominate the gradient.
 ## 2. Temporal structure
 
 * **Daily cycle.** AQI peaks around **18:00 local**
-  (95.1) and bottoms out at **09:00 local**
+  (95.0) and bottoms out at **09:00 local**
   (89.9) -- a swing of
-  5.2 AQI points. Hour-of-day is
+  5.1 AQI points. Hour-of-day is
   therefore encoded cyclically (sin/cos) so that 23:00 and 00:00 sit next to each
   other in feature space.
 * **Weekly cycle.** Sunday is the worst day on average,
   consistent with a traffic-driven component.
 * **Seasonal cycle.** December is the dirtiest month
-  (107.3) and August the cleanest.
+  (107.1) and August the cleanest.
 
 ## 3. Autocorrelation -- the case for the lag window
 
@@ -43,8 +43,8 @@ lets them dominate the gradient.
 | 1 h | 0.992 |
 | 3 h | 0.958 |
 | 12 h | 0.850 |
-| 24 h | 0.717 |
-| 48 h | 0.535 |
+| 24 h | 0.716 |
+| 48 h | 0.534 |
 | 72 h | 0.427 |
 | 168 h | 0.292 |
 
@@ -59,14 +59,14 @@ and the dashboard shows that widening uncertainty band rather than hiding it.
 
 | Variable | Correlation with AQI |
 | --- | --- |
-| `pm2_5` | +0.728 |
+| `pm2_5` | +0.727 |
 | `so2` | +0.529 |
-| `pressure` | +0.480 |
-| `co` | +0.451 |
+| `pressure` | +0.479 |
+| `co` | +0.450 |
 | `wind_speed` | -0.422 |
-| `no2` | +0.387 |
-| `humidity` | -0.346 |
-| `temperature` | -0.289 |
+| `no2` | +0.386 |
+| `humidity` | -0.343 |
+| `temperature` | -0.288 |
 
 Wind speed is the dominant meteorological control: stagnant air traps
 particulates near the surface. That relationship motivates the `stagnation`
