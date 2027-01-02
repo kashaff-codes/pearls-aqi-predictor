@@ -1,11 +1,11 @@
 {
   "model_name": "ridge",
-  "model_rmse": 21.87823620606669,
-  "model_mae": 16.415018321493505,
-  "model_r2": 0.2689612712003601,
-  "updated_at": "2027-01-02T03:08:25.265258+00:00",
-  "training_last_success": "2027-01-01T10:08:23.016572+00:00",
-  "training_last_duration_s": 347.7,
+  "model_rmse": 22.003328141153602,
+  "model_mae": 16.53832847076615,
+  "model_r2": 0.25807693480755406,
+  "updated_at": "2027-01-02T09:36:15.655886+00:00",
+  "training_last_success": "2027-01-02T09:36:15.655785+00:00",
+  "training_last_duration_s": 404.5,
   "feature_last_success": "2027-01-02T03:08:25.265128+00:00",
   "feature_last_duration_s": 0.86
 }
